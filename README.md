@@ -5,7 +5,8 @@
 <p align="center"> 
   <details><summary>BOUNDARIES.</summary>
 
-
+<p align="center">
+🧸 MAIN / PUBLIC BOUNDARIES 
 
 ➖ Dont interact with me if you’re bb or in problematic media  (basic dni)
 
@@ -13,15 +14,28 @@
 
 ➖ I found it weird when someone compares my sona to Twixxel, my sona isn’t inspired by Twixxel nor made to replace him
 
+➖ I often go non-verbal when I’m upset, if you have a problem with that pls dni
+
 ➖ I don’t follow people randomly, so don’t expect me to follow you back 
 
 ➖ I’m selective sharing when it comes to my main fictkins ok?
 
 ➖ Please don’t make fun of my interests if I don’t know you, It makes me feel really embarrassed and awkward
 
-➖ Don’t take inspo or copy my outfits (for pt players 👍🏻)
-
 ➖ Please do not flirt or be parasocial to me, I’m a human being that has boundaries. I’m not interested in you nor is my persona/character. Stop telling me that you wanna be with me.
 
 ➖ I block freely 
+
+<p align="center">
+🌈 FOR PT PLAYERS 
+  
+➖ Don’t take inspo or copy my outfits 👍🏻
+
+➖ I barely have friends in this game, that’s why I’m often seen alone. If you wanna interact with me, go ahead! I don’t mind :o) 
+
+➖ I hide people that bothers or annoys me
+
+➖ I don’t really care about pt dramas, as long it doesn’t involve serious issues such as grooming/racist/homophobic/harassing i will ignore or just watch
+
+
 </details>
