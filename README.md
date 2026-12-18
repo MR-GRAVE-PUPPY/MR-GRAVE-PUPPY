@@ -20,5 +20,5 @@
 　     　　ꮽ᱖ 𝗆𝖽𝖽 + 𝖽ყslᧉxꪱɑ . suspᧉ𝖼tᧉ𝖽 bpdtism <br> 
              　 ◜   hᧉ / ɑոყ  ˖ ꪱոt / 𝖼+h ໐k   <br>
         <br>
-        click this <a href="https://pronouns.cc/@rainbowbridge" target="_blank">🖍️</a> , for more info !<br>
+        click this <a href="https://pronouns.cc/@rainbowbridge" target="_blank">🖍️</a> , 4 more info !<br>
       
