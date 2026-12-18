@@ -17,12 +17,10 @@
   <table>
     <tr>
       <td>
-
-
 ♡ 
-        ◜ 　𝓕ᧉl / 𝓝ull ◞ 2010 ◞ ɑr໐𝖼ᧉ + bꪱ <br>
+        ◜ 　𝓕ᧉl ◞ 2010 ◞ ɑr໐𝖼ᧉ + bꪱ <br>
 　     　　ꮽ᱖ 𝗆𝖽𝖽 + 𝖽ყslᧉxꪱɑ . suspᧉ𝖼tᧉ𝖽 bpd ո autism <br> 
              　 ◜   hᧉ / ɑոყ  ˖ ꪱոt / 𝖼+h ɑrᧉ ໐k  🧸 <br>
         <br>
         click this <a href="https://pronouns.cc/@rainbowbridge" target="_blank">🖍️</a> , for more info !<br>
-        <br>
+      
