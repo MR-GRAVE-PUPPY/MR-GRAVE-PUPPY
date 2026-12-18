@@ -10,15 +10,15 @@
 </p>
 
 
-<div align="center">
+<div align="right">
 <br>  
   <table>
     <tr>
       <td>
 ♡ 
         ◜ 　🧸 ◞ 2010 ◞ ɑr໐𝖼ᧉ + bꪱ <br>
-　     　　ꮽ᱖ 𝗆𝖽𝖽 + 𝖽ყslᧉxꪱɑ . suspᧉ𝖼tᧉ𝖽 bpdtism <br> 
+　     　　ꮽ᱖ 𝗆𝖽𝖽 + 𝖽ყslᧉxꪱɑ .  <br> 
              　 ◜   hᧉ / ɑոყ  ˖ ꪱոt / 𝖼+h ໐k   <br>
         <br>
-        click me! <a href="https://pronouns.cc/@rainbowbridge" target="_blank">🖍️</a> <br>
+       more about me : <a href="https://pronouns.cc/@rainbowbridge"target="_blank">🖍️</a> <br>
       
