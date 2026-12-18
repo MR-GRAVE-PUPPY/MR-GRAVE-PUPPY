@@ -20,7 +20,7 @@
 　     　　ꮽ᱖ 𝗆𝖽𝖽 + 𝖽ყslᧉxꪱɑ .  <br> 
              　 ◜   hᧉ / ɑոყ  ˖ ꪱոt / 𝖼+h ໐k   <br>
         <br>
-       more about me : <a href="https://pronouns.cc/@rainbowbridge"target="_blank">🖍️</a> <br>
+        <a href="https://pronouns.cc/@rainbowbridge"target="_blank">🌈 :</a> <a href="https://avoidment.straw.page"target="_blank">🖍️ :</a> <a href="https://x.com/impresstheking?s=11"target="_blank">💭</a> <br>
       <details>
         
   <summary>꒰ঌ b໐uո𝖽ɑrꪱᧉs  ໒꒱</summary>
