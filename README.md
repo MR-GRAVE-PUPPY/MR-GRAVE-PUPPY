@@ -63,8 +63,8 @@
 
 </p>
 
-</details> ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀ ⠀
-
+</details> ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+<a href="https://x.com/pipopansu?s=11"target="_blank">art blngs 2</a> <br>⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀ ⠀
 
 
       
