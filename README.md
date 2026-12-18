@@ -12,6 +12,9 @@
 
 ➖ Don’t use she/her on me please,  I’m ftm and I am  more comfortable with he/him or any pronouns that doesn’t involve with female appearance 
 
+➖ I’m 16 y/o , pls don’t be weird to me 🥲 also I prefer 14+ ppl to talk with 
+
+
 ➖ I found it weird when someone compares my sona to Twixxel, my sona isn’t inspired by Twixxel nor made to replace him
 
 ➖ I often go non-verbal when I’m upset, if you have a problem with that pls dni
