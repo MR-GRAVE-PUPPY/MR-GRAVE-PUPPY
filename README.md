@@ -2,6 +2,7 @@
   
 [![Hits](https://hits.sh/github.com/githubMR-GRAVE-PUPPY.svg?style=flat-square&label=%F0%90%82%AF&extraCount=100000&color=ff00ee&labelColor=000000)](https://hits.sh/github.com/githubMR-GRAVE-PUPPY/)
 
+  𝖿𝗋𝗈𝗆 𝗆𝗒 𝗋𝗈𝗍𝗍𝗂𝗇𝗀 𝖻𝗈𝖽𝗒, 𝖿𝗅𝗈𝗐𝖾𝗋𝗌 𝗌𝗁𝖺𝗅𝗅 𝗀𝗋𝗈𝗐 𝖺𝗇𝖽 𝖨 𝖺𝗆 𝗂𝗇 𝗍𝗁𝖾𝗆 𝖺𝗇𝖽 𝗍𝗁𝖺𝗍 𝗂𝗌 𝖾𝗍𝖾𝗋𝗇𝗂𝗍𝗒 
 
  <p align="left"><img src="https://file.garden/ayVxR1YTVXOLtEdh/Untitled282_20261219015303.png" width="400" height="auto" align="left"></img></a> <br>
 
